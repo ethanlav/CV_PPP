@@ -136,14 +136,14 @@
     }
 
     .job-title {
-      font-size: 16.5px;
+      font-size: 16px;
       color: var(--accent);
       font-weight: 600;
       margin-top: 4px;
     }
 
     .summary {
-      margin-top: 10px;
+      margin-top: 8px;
       font-size: 13.5px;
       color: var(--text-dark);
     }
@@ -258,7 +258,7 @@
 <body>
 
   <div class="actions">
-    <span class="print-tip">Astuce PDF : cochez « Graphiques d'arrière-plan » dans la fenêtre d'impression et réglez les marges sur « Aucune ».</span>
+    <span class="print-tip">Astuce PDF : cochez « Graphiques d'arrière-plan » et réglez les marges sur « Aucune ».</span>
     <button class="btn-print" onclick="window.print()">Imprimer / Télécharger PDF</button>
   </div>
 
@@ -266,7 +266,6 @@
     <!-- COLONNE DE GAUCHE -->
     <aside class="sidebar">
       <div class="photo-wrapper">
-        <!-- Facultatif : supprimez ce bloc si vous souhaitez un CV sans photo -->
         <img src="photo.jpg" alt="Photo d'Ethan Lavignon">
       </div>
 
@@ -275,18 +274,20 @@
         <ul>
           <li>ethan.lavignon91@gmail.com</li>
           <li>07 66 04 72 70</li>
-          <li>[À compléter : Ville (Code postal)]</li>
-          <!-- À conserver uniquement pour une alternance/apprentissage ou si demandé en cours -->
+          <li>Essonne (91) — Île-de-France</li>
           <li>Né le 07/07/2007</li>
           <li>Permis B — Véhicule personnel</li>
         </ul>
       </div>
 
       <div class="sidebar-section">
-        <h2>Logiciels</h2>
+        <h2>Logiciels & Outils</h2>
         <ul>
-          <li>[À compléter : Bureautique, ex. Word / Excel]</li>
-          <li>[À compléter : Éditeur ou outil Python]</li>
+          <li>WinSchem / WinTypon (CAO)</li>
+          <li>PSIM / Proteus / Matlab</li>
+          <li>AUTOMGEN (Grafcet / Ladder)</li>
+          <li>EcoStruxure / Node-RED</li>
+          <li>Suite Office / LibreOffice</li>
         </ul>
       </div>
 
@@ -294,15 +295,15 @@
         <h2>Langues</h2>
         <ul>
           <li>Français : Langue maternelle</li>
-          <li>Anglais : [À compléter : niveau CECRL, ex. B1 ou B2]</li>
+          <li>Anglais : Niveau B1/B2 (technique)</li>
         </ul>
       </div>
 
       <div class="sidebar-section">
         <h2>Savoir-être</h2>
         <ul>
-          <li>Déterminé</li>
-          <li>Autonome</li>
+          <li>Déterminé et logique</li>
+          <li>Autonome et observateur</li>
           <li>Adaptabilité</li>
           <li>Esprit d'équipe et rigueur sécurité</li>
         </ul>
@@ -311,8 +312,8 @@
       <div class="sidebar-section">
         <h2>Centres d'intérêt</h2>
         <ul>
-          <li>[À compléter : Sport, club ou pratique précise]</li>
-          <li>[À compléter : Projet personnel, technique ou bénévolat]</li>
+          <li>Musculation et préparation physique</li>
+          <li>Mécanique et dépannage électrique</li>
         </ul>
       </div>
     </aside>
@@ -321,37 +322,45 @@
     <main class="main-content">
       <header>
         <h1>Ethan Lavignon</h1>
-        <div class="job-title">Étudiant en BUT GEII</div>
+        <div class="job-title">Étudiant en 2e année de BUT GEII — Recherche d'alternance</div>
         <p class="summary">
-          [À compléter en 2–3 lignes : Titulaire d'un baccalauréat général scientifique (Mathématiques, Physique-Chimie) et actuellement en 2eme année, je recherche une opportunité à partir de [date]. Rigoureux et intéressé par les environnements techniques, je m'appuie sur deux immersions terrain effectuées à la SNCF.]
+          Étudiant en Génie Électrique et Informatique Industrielle à l'IUT d'Évry, je souhaite intégrer la SNCF en contrat d'alternance dans les domaines de la signalisation électrique, de la maintenance d'infrastructure ou des travaux caténaires.
         </p>
       </header>
+
+      <!-- 1. COMPÉTENCES EN PREMIER -->
       <section class="main-section">
         <h2>Compétences & Informatique</h2>
 
         <div class="item">
-          <div class="item-title">Programmation et Web</div>
-          <p>Bases en Python et en HTML/CSS (algorithmique simple, structuration de pages web)</p>
+          <div class="item-title">Électronique & Énergie</div>
+          <p>Conception de schémas et routage PCB (WinSchem/WinTypon), simulation de circuits (PSIM, Proteus), convertisseur Boost, mesures physiques et tests sur banc.</p>
         </div>
 
         <div class="item">
-          <div class="item-title">[À compléter : Autre domaine technique ou scientifique]</div>
-          <p>[À compléter : ex. Démarche expérimentale et mesures physiques, lecture de schémas techniques, analyse de données]</p>
+          <div class="item-title">Informatique embarquée & Programmation</div>
+          <p>Programmation de microcontrôleurs en C/AVR (ATmega32, Arduino), notions en VHDL, bases en HTML/CSS, JavaScript (Node-RED) et Python.</p>
         </div>
-      </section>      
-      
+
+        <div class="item">
+          <div class="item-title">Automatisme & Supervision industrielle</div>
+          <p>Modélisation Grafcet et Ladder (AUTOMGEN, EcoStruxure), communication MQTT, supervision d'équipements avec sécurité et interverrouillage.</p>
+        </div>
+      </section>
+
+      <!-- 2. EXPÉRIENCES EN DEUXIÈME -->
       <section class="main-section">
         <h2>Expériences professionnelles</h2>
 
         <div class="item">
           <div class="item-header">
-            <span class="item-title">Stage en Maîtrise d'Œuvre Travaux (observation)</span>
+            <span class="item-title">Stage Maîtrise d'Œuvre Travaux (observation)</span>
             <span class="item-date">Juin 2023</span>
           </div>
-          <div class="item-subtitle">SNCF — Paris</div>
+          <div class="item-subtitle">SNCF Travaux — Île-de-France</div>
           <ul>
-            <li>[À sélectionner selon votre vécu : Observation du suivi de chantiers ferroviaires et de la coordination entre équipes terrain et études]</li>
-            <li>[À sélectionner selon votre vécu : Découverte des règles de sécurité ferroviaire et des plans de prévention sur chantier]</li>
+            <li>Observation du suivi de chantiers d'infrastructures ferroviaires et de pose de poteaux caténaires.</li>
+            <li>Découverte de la coordination entre prestataires et du respect strict des protocoles de sécurité ferroviaire.</li>
           </ul>
         </div>
 
@@ -360,29 +369,31 @@
             <span class="item-title">Stage Spécialiste Caténaire (observation)</span>
             <span class="item-date">Janvier 2021</span>
           </div>
-          <div class="item-subtitle">SNCF — Paris</div>
-          <p>Stage d'observation d'une semaine : découverte de la maintenance des lignes électriques aériennes et des procédures de sécurité aux abords des voies.</p>
+          <div class="item-subtitle">SNCF Réseau — Melun et Paris</div>
+          <p>Stage d'observation d'une semaine : découverte de la maintenance des installations caténaires, des opérations de bureau d'études et de la sécurité aux abords des voies.</p>
         </div>
       </section>
+
+      <!-- 3. DIPLÔMES EN TROISIÈME -->
       <section class="main-section">
         <h2>Diplômes et Formations</h2>
 
         <div class="item">
           <div class="item-header">
-            <span class="item-title">[À compléter : Votre formation actuelle (BTS, BUT, Licence, Prépa…)]</span>
-            <span class="item-date">Depuis septembre 2025</span>
+            <span class="item-title">BUT Génie Électrique et Informatique Industrielle (GEII)</span>
+            <span class="item-date">2025 – En cours (2e année)</span>
           </div>
-          <div class="item-subtitle">[À compléter : Établissement — Ville]</div>
-          <p>[À compléter : Principaux enseignements, spécialité ou projets réalisés]</p>
+          <div class="item-subtitle">IUT d'Évry Val d'Essonne — Évry-Courcouronnes</div>
+          <p>Spécialisation en énergie, automatisme, électronique et informatique embarquée (projets : robot suiveur de ligne, détecteur thermique sur ATmega32, supervision).</p>
         </div>
 
         <div class="item">
           <div class="item-header">
-            <span class="item-title">Baccalauréat général [À compléter : Mention éventuelle]</span>
+            <span class="item-title">Baccalauréat général</span>
             <span class="item-date">Juillet 2025</span>
           </div>
           <div class="item-subtitle">Lycée Nikola Tesla – Dourdan</div>
-          <p>Spécialités : Mathématiques et Physique-Chimie</p>
+          <p>Spécialités : Mathématiques et Physique-Chimie (NSI en Première)</p>
         </div>
 
         <div class="item">
@@ -394,10 +405,6 @@
           <p>Obtenu avec mention Bien</p>
         </div>
       </section>
-
-
-
-
     </main>
   </div>
 
